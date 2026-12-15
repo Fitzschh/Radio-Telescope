@@ -23,4 +23,4 @@ By committing to this project, it would explore the ability to understand both h
 
 Building a radio telescope from scratch is inherently difficult. But building it while utilizing available resources would lessen that difficulty significantly. For this project, we will be using an old satellite dish
 
-![Old Satellite Dish](instruments/dish/dish_condition_img6.jpg)
+<img src="instruments/dish/dish_condition_img6.jpg" alt="Satellite dish condition" width="400">
