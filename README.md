@@ -15,3 +15,7 @@ The project aims to successfully assemble a scientific instrument; a radio teles
 
 By performing these experiments, this would mark that the successfully built radio telescope is capable of performing actual radio astronomy projects. 
 
+### Motivation
+
+By committing to this project, it would explore the ability to understand both hardware and software applications. Moreover, since the project aims to perform actual scientific experiments, it would undoubtedly introduce environmental factors that cannot be replicated through simulated experiments like a verified dataset. To be able to create a scientific experiment and perform raw experiments with it would prove scientific competence and would be a solid introduction toward experimental physics.
+
