@@ -1,3 +1,4 @@
-# Constructing a scientific instrument: Astronomy Radio Telescope using SDR technology
+# Scientific Instrument: Radio Telescope using SDR Technology
 
-## Creating a scientific data acquisition instrument for experimental science; through observational astronomy and radio science
+## Construction and Implementation of a Scientific Data Acquisition Instrument; and Experimentation with Radio Astronomy
+
