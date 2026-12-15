@@ -4,6 +4,8 @@
 
 ### Hardware and Software Application through Scientific Experiments
 
+![Radio Telescope](assets/radio-telescope-header-img.png)
+
 ## Overview
 
 ### What the project aims for
@@ -21,7 +23,7 @@ By committing to this project, it would explore the ability to understand both h
 
 ### Project Initialization
 
-Building a radio telescope from scratch is inherently difficult. But building it while utilizing available resources would lessen that difficulty significantly. For this project, we will be using an old satellite dish
+Building a radio telescope from scratch is inherently difficult. But building it while utilizing available resources would lessen that difficulty significantly. For this project, we will be using the following resources:
 
 | Instrument | Image | Notes |
 | --- | --- | --- |
