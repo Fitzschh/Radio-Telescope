@@ -23,6 +23,7 @@ By committing to this project, it would explore the ability to understand both h
 
 Building a radio telescope from scratch is inherently difficult. But building it while utilizing available resources would lessen that difficulty significantly. For this project, we will be using an old satellite dish
 
-| Dish | Notes |
-| --- | --- |
-| <img src="instruments/dish/dish_condition_img1.jpg" alt="Satellite dish" width="300"> | <br> By using an old satellite dish, a fully parabolic dish is acquired and is eliminating the risk of creating one from scratch which could potentially cost too much time due to imperfections regarding its parabolic shape. Moreover, this saves resources and in financial aspects as well since this satellite dish isn't used anymore.<br> | 
+| Instrument | Image | Notes |
+| --- | --- | --- |
+| Dish | <img src="instruments/dish/dish_condition_img6.jpg" alt="Satellite dish" width="300"> | <br> By using an old satellite dish, a fully parabolic dish is acquired and is eliminating the risk of creating one from scratch which could potentially cost too much time due to imperfections regarding its parabolic shape. Moreover, this saves resources and in financial aspects as well since this satellite dish isn't used anymore.<br> |
+
