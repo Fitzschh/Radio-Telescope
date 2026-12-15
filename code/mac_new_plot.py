@@ -7,8 +7,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 
-source = Path.home() / "radio-telescope" / "instruments" / "data" / "day2_rain_2026-10-22_0200.csv"
-output = Path.home() / "radio-telescope" / "graphs" / "day2_rain_power_vs_time_clean.png"
+source = Path.home() / "radio-telescope" / "instruments" / "data" / "loc_micheal_2026-12-14_1200.csv"
+output = Path.home() / "radio-telescope" / "graphs" / "loc_micheal_2026-12-14_1200_power_vs_time_clean.png"
 
 output.parent.mkdir(parents=True, exist_ok=True)
 
@@ -54,7 +54,7 @@ plt.plot(times, powers, linewidth=1)
 
 plt.xlabel("Time")
 plt.ylabel("Average Reported Power (dB)")
-plt.title("Batch 2 - Power vs Time")
+plt.title("December 14, 2026 - Solar Power Spike Detection Attempt - Power vs Time")
 
 plt.gca().xaxis.set_major_formatter(mdates.DateFormatter("%H:%M"))
 plt.gca().xaxis.set_major_locator(mdates.MinuteLocator(interval=10))
