@@ -19,3 +19,8 @@ By performing these experiments, this would mark that the successfully built rad
 
 By committing to this project, it would explore the ability to understand both hardware and software applications. Moreover, since the project aims to perform actual scientific experiments, it would undoubtedly introduce environmental factors that cannot be replicated through simulated experiments like a verified dataset. To be able to create a scientific experiment and perform raw experiments with it would prove scientific competence and would be a solid introduction toward experimental physics.
 
+### Project Initialization
+
+Building a radio telescope from scratch is inherently difficult. But building it while utilizing available resources would lessen that difficulty significantly. For this project, we will be using an old satellite dish
+
+![Old Satellite Dish](instruments/dish/dish_condition_img6.jpg)
