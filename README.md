@@ -28,5 +28,10 @@ Building a radio telescope from scratch is inherently difficult. But building it
 | Instrument | Image | Notes |
 | --- | --- | --- |
 | Dish | <img src="instruments/dish/dish_condition_img6.jpg" alt="Satellite dish" width="300"> | <br> By using an old satellite dish, a fully parabolic dish is acquired and is eliminating the risk of creating one from scratch which could potentially cost too much time due to imperfections regarding its parabolic shape. Moreover, this saves resources and in financial aspects as well since this satellite dish isn't used anymore.<br> |
-| SDR Blog | <img src="instruments/components/rtl-sdr-blog-v4l.jpg" alt="SDR Blog" width="300">| <br> To convert the raw radio frequencies the radio telescope receives into a digital data that could be interpreted through software. In this case, RTL-SDR Blog V4 Lite is a solid choice in terms of budget and sustainability.<br>|
+| SDR Blog | <img src="instruments/components/rtl-sdr-blog-v4l.jpg" alt="SDR Blog" width="300">| <br> To convert the raw radio frequencies the radio telescope receives into digital data that could be interpreted through software. In this case, RTL-SDR Blog V4 Lite is a solid choice in terms of budget and sustainability.<br>|
 
+## Solar Power Spike Detection Experiment
+
+### Introduction
+
+Radio waves exists everywhere in our daily lives, our electronic devices emits most of it. But there is one wave that is particularly strong that it out powers the radio waves existing that is surrounding us, that would be the Sun's radio wave. The goal of this experiment is to intercept that radio wave and analyze the power spike it creates compared to the common radio waves we receive most of the time. By setting up a radio telescope using an old generic Ku-band LNB (Low Noise Block) for TVs, and an RTL-SDR Blog V4 Lite to convert that frequency into digital data to be used for data analysis and graph observations.
