@@ -27,8 +27,9 @@ Building a radio telescope from scratch is inherently difficult. But building it
 
 | Instrument | Image | Notes |
 | --- | --- | --- |
-| Dish | <img src="instruments/dish/dish_condition_img6.jpg" alt="Satellite dish" width="300"> | <br> By using an old satellite dish, a fully parabolic dish is acquired and is eliminating the risk of creating one from scratch which could potentially cost too much time due to imperfections regarding its parabolic shape. Moreover, this saves resources and in financial aspects as well since this satellite dish isn't used anymore.<br> |
+| Dish | <img src="instruments/dish/dish_condition_img6.jpg" alt="Satellite dish" width="300"> | <br> By using an old satellite dish, a fully parabolic dish is acquired and is eliminating the risk of creating one from scratch which could potentially cost too much time due to imperfections regarding its parabolic shape. Moreover, this saves resources and in financial aspects as well since this satellite dish isn't used anymore.<br>|
 | SDR Blog | <img src="instruments/components/rtl-sdr-blog-v4l.jpg" alt="SDR Blog" width="300">| <br> To convert the raw radio frequencies the radio telescope receives into digital data that could be interpreted through software. In this case, RTL-SDR Blog V4 Lite is a solid choice in terms of budget and sustainability.<br>|
+| Bias Tee | <img src="instruments/components/Bias-Tee.HEIC" alt="Bias Tee" width="300">| <br> In order to power the old Generic Ku-Band LNB used for TV, at least 13V should be passed through to power it. The Bias Tee's role is to only let the 13V of power pass through the coaxial cable connected toward the Generic Ku-Band LNB, while blocking voltage that could damage the computer as well as the SDR-Blog on the other end.<br>|
 
 ## Solar Power Spike Detection Experiment
 
