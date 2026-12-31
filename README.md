@@ -21,6 +21,15 @@ By performing these experiments, this would mark that the successfully built rad
 
 By committing to this project, it would explore the ability to understand both hardware and software applications. Moreover, since the project aims to perform actual scientific experiments, it would undoubtedly introduce environmental factors that cannot be replicated through simulated experiments like a verified dataset. To be able to create a scientific experiment and perform raw experiments with it would prove scientific competence and would be a solid introduction toward experimental physics.
 
+## Solar Power Spike Detection Experiment
+
+### Introduction
+
+Radio waves exists everywhere in a day to day occurrence, our electronic devices emits most of it. Usually, we correlate radio waves mostly with radios, antennas, televisions, and phones. But in reality, radio waves exists naturally; and we were only able to understand its nature that allowed us to manipulate it and utilize such occurrence. And there is one wave that is particularly strong that it out powers the radio waves existing that is surrounding us, that would be the Sun's radio wave. 
+
+The goal of this experiment is to intercept that radio wave and analyze the power spike it creates compared to the common radio waves we receive most of the time. By setting up a radio telescope using an old generic Ku-band LNB (Low Noise Block) for TVs, and an RTL-SDR Blog V4 Lite to convert that frequency into digital data to be used for data analysis and graph observations.
+
+
 ### Project Initialization
 
 Building a radio telescope from scratch is inherently difficult. But building it while utilizing available resources would lessen that difficulty significantly. For this project, we will be using the following resources:
@@ -30,9 +39,5 @@ Building a radio telescope from scratch is inherently difficult. But building it
 | Dish | <img src="instruments/dish/dish_condition_img6.jpg" alt="Satellite dish" width="300"> | <br> By using an old satellite dish, a fully parabolic dish is acquired and is eliminating the risk of creating one from scratch which could potentially cost too much time due to imperfections regarding its parabolic shape. Moreover, this saves resources and in financial aspects as well since this satellite dish isn't used anymore.<br>|
 | SDR Blog | <img src="instruments/components/rtl-sdr-blog-v4l.jpg" alt="SDR Blog" width="300">| <br> To convert the raw radio frequencies the radio telescope receives into digital data that could be interpreted through software. In this case, RTL-SDR Blog V4 Lite is a solid choice in terms of budget and sustainability.<br>|
 | Bias Tee | <img src="instruments/components/Bias-Tee.jpeg" alt="Bias Tee" width="300">| <br> In order to power the old Generic Ku-Band LNB used for TV, at least 13V should be passed through to power it. The Bias Tee's role is to only let the 13V of power pass through the coaxial cable connected toward the Generic Ku-Band LNB, while blocking voltage that could damage the computer as well as the SDR-Blog on the other end.<br>|
+| AC/DC Adaptor | <img src="" alt="AC/DC Adaptor" width="300"> | <br> To provide the exact amount of voltage for the old Generic Ku-Band LNB, an AC/DC Adaptor transforms AC supply into a 13V DC power supply which will be used to power the LNB through Bias Tee then toward the coaxial cable connecting the LNB. <br>|
 
-## Solar Power Spike Detection Experiment
-
-### Introduction
-
-Radio waves exists everywhere in our daily lives, our electronic devices emits most of it. But there is one wave that is particularly strong that it out powers the radio waves existing that is surrounding us, that would be the Sun's radio wave. The goal of this experiment is to intercept that radio wave and analyze the power spike it creates compared to the common radio waves we receive most of the time. By setting up a radio telescope using an old generic Ku-band LNB (Low Noise Block) for TVs, and an RTL-SDR Blog V4 Lite to convert that frequency into digital data to be used for data analysis and graph observations.
