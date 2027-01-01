@@ -23,14 +23,14 @@ By committing to this project, it would explore the ability to understand both h
 
 ## Solar Power Spike Detection Experiment
 
-### Introduction
+### <ins>Introduction</ins>
 
 Radio waves exists everywhere in a day to day occurrence, our electronic devices emits most of it. Usually, we correlate radio waves mostly with radios, antennas, televisions, and phones. But in reality, radio waves exists naturally; and we were only able to understand its nature that allowed us to manipulate it and utilize such occurrence. And there is one wave that is particularly strong that it out powers the radio waves existing that is surrounding us, that would be the Sun's radio wave. 
 
 The goal of this experiment is to intercept that radio wave and analyze the power spike it creates compared to the common radio waves we receive most of the time. By setting up a radio telescope using an old generic Ku-band LNB (Low Noise Block) for TVs, and an RTL-SDR Blog V4 Lite to convert that frequency into digital data to be used for data analysis and graph observations.
 
 
-### Project Initialization
+### <ins>Project Initialization</ins>
 
 Building a radio telescope from scratch is inherently difficult. But building it while utilizing available resources would lessen that difficulty significantly. For this project, we will be using the following resources:
 
@@ -42,4 +42,17 @@ Building a radio telescope from scratch is inherently difficult. But building it
 | AC/DC Adaptor | <img src="instruments/components/ACDC_adaptor.jpeg" alt="AC/DC Adaptor" width="300"> | <br> To provide the exact amount of voltage for the old Generic Ku-Band LNB, an AC/DC Adaptor transforms AC supply into a 13V DC power supply which will be used to power the LNB through Bias Tee then toward the coaxial cable connecting the LNB. <br>|
 | Mini-PC | <img src="instruments/hardware/pc_used_exp.jpg" alt="Mini PC" width="300">| <br> Since long radio observations is essential, a PC capable of running on long duration is a non-negotiable. As such, we will be using an old Mini-PC with an outdated chip as it is capable enough for the purpose of the experiment. Normally, it would be bearable to run the PC with a Windows as its operating system. So instead, Linux Debian was used as the operating system of the PC to reduce RAM usage and expend them for scientific workflows.<br>|
 | Generic Ku-Band LNB |<img src="instruments/components/old_ku_band_lnb.jpeg" alt="Generic LNB" width="300">| <br> To successfully detect and record radio waves, a receiver must exist along with the dish, since the experiment aims to detect the solar power spike when faced directly on the sun; an old Generic Ku-band LNB should be enough to trace this particular phenomenon. <br>|
+
+
+### <ins>Physics Fundamentals</ins>
+
+#### <ins>Waves</ins>
+
+A wave is a disturbance that propagates through space or a medium, transferring energy from one location to another. What exactly does "propagates" mean? Consider a bunch of people lining up in a straight line, suppose they are playing a game. A game where the last person starts by tapping the person in front of them. The rules is simple, when a person is tapped, they have to tap the ones in front of them. And once they have tapped someone, their hands must go down. Now suppose a tap started from the last person on the line. Let's say that person is called Person $A$. In front of Person $A$, stands Person $B$; $A$ tapped $B$. And after $A$ successfully tapped $B$, $A$ put his arms down. Now $B$ has to tap the person in front of them. Now suppose the one standing in front of $B$ is $C$, and in front of $C$ is $D$, and so on. We should be getting this:
+
+$$
+A \rightarrow B \rightarrow C \rightarrow D \rightarrow E \right arrow \cdots
+$$
+
+
 
