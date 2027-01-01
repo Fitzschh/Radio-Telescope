@@ -48,10 +48,24 @@ Building a radio telescope from scratch is inherently difficult. But building it
 
 #### <ins>Waves</ins>
 
-A wave is a disturbance that propagates through space or a medium, transferring energy from one location to another. What exactly does "propagates" mean? Consider a bunch of people lining up in a straight line, suppose they are playing a game. A game where the last person starts by tapping the person in front of them. The rules is simple, when a person is tapped, they have to tap the ones in front of them. And once they have tapped someone, their hands must go down. Now suppose a tap started from the last person on the line. Let's say that person is called Person $A$. In front of Person $A$, stands Person $B$; $A$ tapped $B$. And after $A$ successfully tapped $B$, $A$ put his arms down. Now $B$ has to tap the person in front of them. Now suppose the one standing in front of $B$ is $C$, and in front of $C$ is $D$, and so on. We should be getting this:
+A wave is a disturbance that propagates through space or a medium, transferring energy from one location to another. What exactly does "propagates" mean? Consider a bunch of people lining up in a straight line, suppose they are playing a game. A game where the last person starts by tapping the person in front of them. The rules is simple, when a person is tapped, they have to tap the ones in front of them. And once they have tapped someone, their hands must go down. 
+
+Now suppose a tap started from the last person on the line. Let's say that person is called Person $A$. In front of Person $A$, stands Person $B$; $A$ tapped $B$. And after $A$ successfully tapped $B$, $A$ put his arms down. Now $B$ has to tap the person in front of them. Now suppose the one standing in front of $B$ is $C$, and in front of $C$ is $D$, and so on. 
+
+We should be getting this:
 
 $$
-A \rightarrow B \rightarrow C \rightarrow D \rightarrow E \right arrow \cdots
+A \rightarrow B \rightarrow C \rightarrow D \rightarrow E \rightarrow \cdots
+$$
+
+Now we should be seeing a phenomenon where a tap is being passed from one person to another continuously until the end is reached. We can also see this same phenomenon when we drop an object on a water, and it ripples starting from the source of the drop. The tap in our example is what serves as **energy** being transferred from one point to another, and the people lining up, serves as a **medium** where the energy must travel. 
+
+Notice that the tap traveled starting from the first person to the last, without the first person moving away from its original position. This is what a wave basically looks like conceptually. 
+
+So in definition:
+
+$$
+\text{Waves transport energy without necessarily transporting matter over the same distance.}
 $$
 
 
