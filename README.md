@@ -48,9 +48,9 @@ Building a radio telescope from scratch is inherently difficult. But building it
 
 #### <ins>Waves</ins>
 
-A wave is a disturbance that propagates through space or a medium, transferring energy from one location to another. What exactly does "propagates" mean? Consider a bunch of people lining up in a straight line, suppose they are playing a game. A game where the last person starts by tapping the person in front of them. The rules is simple, when a person is tapped, they have to tap the ones in front of them. And once they have tapped someone, their hands must go down. 
+A wave is a disturbance that propagates through space or a medium, transferring energy from one location to another. What exactly does "propagates" mean? Consider a bunch of people lining up in a straight line, suppose they are playing a game. A game where the first person starts by tapping the person in front of them. The rules is simple, when a person is tapped, they have to tap the ones in front of them. And once they have tapped someone, their hands must go down. 
 
-Now suppose a tap started from the last person on the line. Let's say that person is called Person $A$. In front of Person $A$, stands Person $B$; $A$ tapped $B$. And after $A$ successfully tapped $B$, $A$ put his arms down. Now $B$ has to tap the person in front of them. Now suppose the one standing in front of $B$ is $C$, and in front of $C$ is $D$, and so on. 
+Now suppose a tap started from the first person on the line. Let's say that person is called Person $A$. In front of Person $A$, stands Person $B$; $A$ tapped $B$. And after $A$ successfully tapped $B$, $A$ put his arms down. Now $B$ has to tap the person in front of them. Now suppose the one standing in front of $B$ is $C$, and in front of $C$ is $D$, and so on. 
 
 We should be getting this:
 
@@ -68,5 +68,30 @@ $$
 \text{Waves transport energy without necessarily transporting matter over the same distance.}
 $$
 
+We know that the ripples occurred when an object causes a disturbance on the water, which is an example of a wave.
 
+But these are not the kind of waves we will be tackling down with our project. What exactly are the difference?
 
+There are two types of waves:
+
+1. **Mechanical Waves**
+
+Mechanical waves require a physical medium to propagate.
+
+That's where the example of water waves traveling across the surface of water is categorized into.
+
+Even sound is also one of the waves that falls under the mechanical waves category, since when we remove air, which is the medium for sound, ordinary sound cannot propagate and such no sounds travels through a vacuum. 
+
+2. **Electromagnetic Waves**
+
+Electromagnetic waves are different. They do not require a physical medium.
+
+They can propagate through a vacuum, which is precisely how sunlight travels from the Sun to Earth.
+
+There are two changing fields in an electromagnetic wave:
+- An electric field
+- A magnetic field
+
+These fields oscillate perpendicular to one another and to the direction in which the wave propagates. 
+
+Visible light, infrared radiation, ultraviolet radiation, X-rays, and radio waves are all forms of electromagnetic radiation.
