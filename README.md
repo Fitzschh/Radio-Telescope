@@ -121,3 +121,9 @@ Where:
 Unlike visible light, radio waves cannot be directly observed by the human eye. Specialized equipment is required to receive and measure them.
 
 #### <ins>The Sun</ins>
+
+The Sun, residing at the center of our solar system. It provides light and energy, which is essential for our biological necessities, especially with plants and humans itself. It is a natural source of electromagnetic radiation, emitting energy across a wide range of frequencies, including radio waves. 
+
+While most people are familiar with observing the Sun through visible light, it can also be studied through its radio emissions. 
+
+Observing the Sun through radio frequencies provides another way of studying its activity beyond what can be seen through ordinary optical observation. 
