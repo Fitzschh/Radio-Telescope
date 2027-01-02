@@ -98,7 +98,7 @@ Visible light, infrared radiation, ultraviolet radiation, X-rays, and radio wave
 
 The Sun does not only emit visible light. It also emits electromagnetic radiation at radio frequencies.
 
-#### Radio Waves
+#### <ins>Radio Waves</ins>
 
 Radio waves are a type of electromagnetic radiation. They are produced by various natural and artificial sources, including stars, planets, communication equipment, and the Sun.
 
@@ -114,7 +114,10 @@ c = f \lambda
 $$
 
 Where:
-$c =$ Speed of light
-$f =$ Frequency
-$\lambda =$ Wavelength
+- $c =$ Speed of light
+- $f =$ Frequency
+- $\lambda =$ Wavelength
 
+Unlike visible light, radio waves cannot be directly observed by the human eye. Specialized equipment is required to receive and measure them.
+
+#### <ins>The Sun</ins>
