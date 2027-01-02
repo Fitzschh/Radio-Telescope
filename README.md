@@ -95,3 +95,26 @@ There are two changing fields in an electromagnetic wave:
 These fields oscillate perpendicular to one another and to the direction in which the wave propagates. 
 
 Visible light, infrared radiation, ultraviolet radiation, X-rays, and radio waves are all forms of electromagnetic radiation.
+
+The Sun does not only emit visible light. It also emits electromagnetic radiation at radio frequencies.
+
+#### Radio Waves
+
+Radio waves are a type of electromagnetic radiation. They are produced by various natural and artificial sources, including stars, planets, communication equipment, and the Sun.
+
+Radio waves have three important properties:
+- **Frequency**: How many wave cycles occur per second, measured in Hertz (Hz).
+- **Wavelength**: The distance covered by one complete wave cycle.
+- **Amplitude**: The strength of the oscillating electromagnetic field.
+
+Frequency and wavelength are related by the speed of light:
+
+$$
+c = f \lambda
+$$
+
+Where:
+$c =$ Speed of light
+$f =$ Frequency
+$\lambda =$ Wavelength
+
